@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-BCA Data Science &amp; AI Student 🎓 | Jharkhand State Rank 3 🏆 |  • Python  • SQL • HTML • CSS • JavaScript | Exploring AI &amp; Data Science 🚀
+BCA Data Science &amp; AI Student 🎓 | Jharkhand State Rank 3 🏆 IMD NEW DELHI |  • Python  • SQL • HTML • CSS • JavaScript | Exploring AI &amp; Data Science 🚀
 
 🔭 &nbsp;I'm currently working on **Building Websites, Learning Programming, AI &amp; Communication Skills**  
 🌱 &nbsp;I'm currently learning **C • C++ •  • Java • DSA**
